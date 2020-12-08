@@ -21,7 +21,6 @@
 <ul>
 <li> <a href="https://surfheaven.eu/">Surfheaven</a>
 <li> <a href="https://gamebanana.com/maps/games/4660">Gamebanana</a>
-<li> <a href="https://yadi.sk/d/FBqRPOYA9moDsA">KlemixSurfer</a>
 </ul>
 </ul> 
 <ol>
