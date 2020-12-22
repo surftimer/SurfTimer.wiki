@@ -2,7 +2,7 @@
 * The below is required to successfully setup your CS:GO surf server. 
   * [SourceMod 1.10](https://www.sourcemod.net/downloads.php?branch=stable)
   * [Metamod 1.10](https://www.sourcemm.net/downloads.php/?branch=stable)
-  * [DHooks](https://forums.alliedmods.net/attachment.php?attachmentid=181954&d=1591738802)
+  * [DHooks](https://github.com/peace-maker/DHooks2/releases)
   * [SMJansson](https://github.com/JoinedSenses/SMJansson/archive/master.zip)
   * SteamWorks ([Windows](http://users.alliedmods.net/~kyles/builds/SteamWorks/SteamWorks-git132-windows.zip) or [Linux](https://github.com/KyleSanderson/SteamWorks/releases/download/1.2.3c/package-lin.tgz))
   * Sourcemod-Discord API ([Pre-compiled](https://github.com/surftimer/Surftimer-Official/releases/download/285/discord_api.smx) or [Self-compile](https://github.com/Deathknife/sourcemod-discord/archive/master.zip))
