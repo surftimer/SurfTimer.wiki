@@ -8,6 +8,7 @@
   * Sourcemod-Discord API ([Pre-compiled](https://github.com/surftimer/Surftimer-Official/releases/download/285/discord_api.smx) or [Self-compile](https://github.com/Deathknife/sourcemod-discord/archive/master.zip))
   * Surftimer plugin latest stable release ([Pre-compiled](https://github.com/surftimer/Surftimer-Official/releases/download/285/SurfTimer.smx) or [Self-compile](https://github.com/surftimer/Surftimer-Official/archive/master.zip))
     * If you are going to self-compile the latest [Development version](https://github.com/surftimer/Surftimer-Official/archive/dev.zip) please keep in mind that we **do not recommend** this as it will probably contain more bugs than the latest stable version  
+  * **Note: MySQL User must use/have `mysql_native_password` authentifcation/method.**
   * A [MySQL Database](https://github.com/surftimer/Surftimer-Official/wiki/1.1.1-%7C-Installing-Requirements#install-and-configure-mysql-database) (MySQL 5.7 / 8+ / MariaDB supported) 
   * Stripper ([Windows](http://www.bailopan.net/stripper/snapshots/1.2/stripper-1.2.2-git129-windows.zip) or [Linux](http://www.bailopan.net/stripper/snapshots/1.2/stripper-1.2.2-git129-linux.tar.gz)) (The recommended filters are included in the surftimer-Official package)
   * Movement unlocker ([Plugin](http://www.sourcemod.net/vbcompiler.php?file_id=141520) and [Config](https://forums.alliedmods.net/attachment.php?attachmentid=141521&d=1495261818)) (This is required to allow pre-strafing)
